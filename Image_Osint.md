@@ -1,0 +1,36 @@
+Google Sheets https://www.google.co.uk/sheets/about/ 
+Map My Sheet: https://workspace.google.com/marketpl...   
+Google Sheets function IMPORTHTML:
+=IMPORTHTML("https://en.wikipedia.org/wiki/List_of...","table",0)
+
+MORE RESOURCES
+TowardsDataScience: https://towardsdatascience.com/import...
+Octoparse: https://www.octoparse.com/blog/scrapi...
+Ben Collins: https://www.benlcollins.com/spreadshe...
+Spreadsheetpoint: https://spreadsheetpoint.com/scrape-w...
+Alternative more powerful method from Google Earth: https://www.google.com/earth/outreach...
+Google Earth Pro: https://www.google.com/intl/en_uk/ear...
+Sentinel Hub EO Browser: https://apps.sentinel-hub.com/eo-brow...
+Google Earth Online: https://earth.google.com/web/search/H...
+Maxar: https://www.maxar.com/
+Planet Labs: https://www.planet.com/ 
+Airbus: https://intelligence.airbus.com/imagery/ 
+SkyFi: https://www.skyfi.com/ 
+Apollo Mapping: https://apollomapping.com/ 
+https://github.com/mgramin/awesome-db-tools
+https://imagehunter.apollomapping.com/
+https://citizenevidence.org/2021/04/09/geolocation-mahibere-dego/
+Maxar: https://www.maxar.com/
+Planet Labs: https://www.planet.com/ 
+Airbus: https://intelligence.airbus.com/imagery/ 
+SkyFi: https://www.skyfi.com/ 
+Apollo Mapping: https://apollomapping.com/ 
+
+The OSINT At Home series is useful for those looking to find digital breadcrumbs and pick up some methods of open source intelligence (OSINT), digital investigations and good old plain research. No matter who you are, or where you are in the world, you can follow these tutorials from home with publicly available information to answer questions such as who, what, where and when. 
+
+CREDITS FOR THIS TUTORIAL
+Music Intro: World’s Fair – God Mode
+Music Title and End: Dhaka by Kevin MacLeod is licensed under a Creative Commons Attribution 4.0 license. https://creativecommons.org/licenses/... 
+Source: http://incompetech.com/music/royalty-... 
+
+
